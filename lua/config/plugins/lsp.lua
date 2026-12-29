@@ -47,7 +47,6 @@ return {
 				'lua_ls',
 				'oxlint',
 				'tsgo',
-				'osc_tailwind',
 			})
 
 			vim.api.nvim_create_autocmd('LspAttach', {
